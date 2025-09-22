@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - AirForecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">AirForecast 🌿</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cities.html">Cities</a></li>
+                <li><a href="forecast.html">Forecast</a></li>
+                <li><a href="notifications.html" class="active">Notifications</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Notifications Section -->
+    <main class="page-content">
+        <div class="container">
+            <h1>Smart Alerts & Notifications</h1>
+            <p class="page-subtitle">Stay informed with personalized air quality alerts and health recommendations</p>
+
+            <div class="notifications-grid">
+                <div class="notification-card health">
+                    <div class="notification-icon">🏥</div>
+                    <div class="notification-content">
+                        <h3>Health Notifications</h3>
+                        <p>Air quality may affect sensitive individuals. Consider reducing outdoor activities.</p>
+                        <div class="notification-meta">
+                            <span class="timestamp">2 hours ago</span>
+                            <span class="priority high">High Priority</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="notification-card mask">
+                    <div class="notification-icon">😷</div>
+                    <div class="notification-content">
+                        <h3>Wear Mask Alert</h3>
+                        <p>Elevated pollution levels detected in Mumbai. Wear N95 masks when outdoors.</p>
+                        <div class="notification-meta">
+                            <span class="timestamp">4 hours ago</span>
+                            <span class="priority high">High Priority</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="notification-card pollution">
+                    <div class="notification-icon">⚠️</div>
+                    <div class="notification-content">
+                        <h3>High Pollution Warning</h3>
+                        <p>NO₂ levels in Pune expected to exceed safe limits tomorrow. Plan indoor activities.</p>
+                        <div class="notification-meta">
+                            <span class="timestamp">6 hours ago</span>
+                            <span class="priority critical">Critical</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="notification-card good-air">
+                    <div class="notification-icon">✅</div>
+                    <div class="notification-content">
+                        <h3>Good Air Quality Info</h3>
+                        <p>Excellent air quality forecast for Nagpur. Perfect time for outdoor activities and exercise.</p>
+                        <div class="notification-meta">
+                            <span class="timestamp">8 hours ago</span>
+                            <span class="priority low">Low Priority</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="notification-card exercise">
+                    <div class="notification-icon">🏃</div>
+                    <div class="notification-content">
+                        <h3>Exercise Recommendations</h3>
+                        <p>Air quality is moderate. Light outdoor exercise is acceptable, but avoid intense activities.</p>
+                        <div class="notification-meta">
+                            <span class="timestamp">12 hours ago</span>
+                            <span class="priority medium">Medium Priority</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="notification-card sensitive">
+                    <div class="notification-icon">👥</div>
+                    <div class="notification-content">
+                        <h3>Sensitive Groups Alert</h3>
+                        <p>Children, elderly, and people with respiratory conditions should limit outdoor exposure.</p>
+                        <div class="notification-meta">
+                            <span class="timestamp">1 day ago</span>
+                            <span class="priority high">High Priority</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="footer-tagline">AirForecast – Advanced air quality forecasting for a healthier future</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

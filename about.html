@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - AirForecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">AirForecast 🌿</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cities.html">Cities</a></li>
+                <li><a href="forecast.html">Forecast</a></li>
+                <li><a href="notifications.html">Notifications</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <main class="page-content">
+        <div class="container">
+            <h1>About AirForecast</h1>
+            
+            <div class="about-section">
+                <h2>Project Overview</h2>
+                <p>AirForecast is an advanced air quality prediction system that provides short-term forecasts of gaseous air pollutants, specifically Ozone (O₃) and Nitrogen Dioxide (NO₂), for Maharashtra cities. Our system combines satellite observations with reanalysis data to deliver accurate 24-48 hour predictions, helping communities make informed decisions about outdoor activities and health protection measures.</p>
+            </div>
+
+            <div class="about-section">
+                <h2>Satellite Monitoring</h2>
+                <p>Our monitoring system leverages cutting-edge satellite technology including:</p>
+                <ul>
+                    <li><strong>Sentinel-5P TROPOMI:</strong> High-resolution NO₂ and O₃ measurements</li>
+                    <li><strong>MODIS Terra/Aqua:</strong> Aerosol optical depth and atmospheric conditions</li>
+                    <li><strong>Geostationary satellites:</strong> Real-time atmospheric monitoring</li>
+                    <li><strong>Ground validation:</strong> Integration with local air quality monitoring stations</li>
+                </ul>
+            </div>
+
+            <div class="about-section">
+                <h2>AI/ML Model Approach</h2>
+                <p>Our forecasting system employs advanced machine learning algorithms:</p>
+                <ul>
+                    <li><strong>Deep Learning Models:</strong> LSTM networks for time-series prediction</li>
+                    <li><strong>Random Forest:</strong> Ensemble methods for robust predictions</li>
+                    <li><strong>Feature Engineering:</strong> Meteorological and seasonal factors integration</li>
+                    <li><strong>Model Validation:</strong> Cross-validation with historical data</li>
+                    <li><strong>Real-time Updates:</strong> Continuous model improvement with new data</li>
+                </ul>
+            </div>
+
+            <div class="about-section">
+                <h2>Data Sources</h2>
+                <div class="data-sources-grid">
+                    <div class="data-source">
+                        <h4>🛰️ Satellite Data</h4>
+                        <p>ESA Sentinel-5P, NASA MODIS, NOAA GOES-16</p>
+                    </div>
+                    <div class="data-source">
+                        <h4>🌤️ Reanalysis Data</h4>
+                        <p>ERA5, MERRA-2, NCEP-FNL</p>
+                    </div>
+                    <div class="data-source">
+                        <h4>🏭 Ground Stations</h4>
+                        <p>CPCB, MPCB monitoring networks</p>
+                    </div>
+                    <div class="data-source">
+                        <h4>🌡️ Meteorological</h4>
+                        <p>IMD weather stations and forecasts</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>Contact Information</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Email:</strong> 
+                        <a href="mailto:airquality@research.edu">airquality@research.edu</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Phone:</strong> 
+                        <a href="tel:+919876543210">+91 98765 43210</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Address:</strong> 
+                        <p>Environmental Research Institute<br>
+                        Maharashtra, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>Research Team</h2>
+                <p>Our multidisciplinary team combines expertise in atmospheric science, remote sensing, machine learning, and environmental health to deliver accurate and actionable air quality forecasts for Maharashtra communities.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="footer-tagline">AirForecast – Advanced air quality forecasting for a healthier future</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="cities.html">Cities</a></li>
+                            <li><a href="forecast.html">Forecast</a></li>
+                            <li><a href="about.html">About</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#resources">Resources</a></li>
+                            <li><a href="#api">API Documentation</a></li>
+                            <li><a href="#data">Data Sources</a></li>
+                            <li><a href="#research">Research Papers</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

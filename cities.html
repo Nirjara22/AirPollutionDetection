@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cities - AirForecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">AirForecast 🌿</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cities.html" class="active">Cities</a></li>
+                <li><a href="forecast.html">Forecast</a></li>
+                <li><a href="notifications.html">Notifications</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Cities Section -->
+    <main class="page-content">
+        <div class="container">
+            <h1>Maharashtra Cities</h1>
+            <p class="page-subtitle">Explore detailed air quality information for major Maharashtra cities</p>
+
+            <!-- City Selection -->
+            <div class="city-selector">
+                <label for="citySelect">Select City:</label>
+                <select id="citySelect" onchange="updateCityInfo()">
+                    <option value="mumbai">Mumbai</option>
+                    <option value="pune">Pune</option>
+                    <option value="nagpur">Nagpur</option>
+                    <option value="nashik">Nashik</option>
+                    <option value="aurangabad">Aurangabad</option>
+                    <option value="solapur">Solapur</option>
+                    <option value="kolhapur">Kolhapur</option>
+                </select>
+            </div>
+
+            <!-- City Information -->
+            <div class="city-info-container">
+                <div id="cityInfo" class="city-info">
+                    <!-- City information will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Cities Grid -->
+            <div class="cities-grid">
+                <div class="city-card" data-city="mumbai">
+                    <h3>Mumbai</h3>
+                    <div class="aqi-indicator good">AQI: 85</div>
+                    <p>Current: Moderate</p>
+                    <div class="pollutant-levels">
+                        <span>NO₂: 32 µg/m³</span>
+                        <span>O₃: 45 µg/m³</span>
+                    </div>
+                </div>
+                <div class="city-card" data-city="pune">
+                    <h3>Pune</h3>
+                    <div class="aqi-indicator moderate">AQI: 115</div>
+                    <p>Current: Moderate</p>
+                    <div class="pollutant-levels">
+                        <span>NO₂: 28 µg/m³</span>
+                        <span>O₃: 52 µg/m³</span>
+                    </div>
+                </div>
+                <div class="city-card" data-city="nagpur">
+                    <h3>Nagpur</h3>
+                    <div class="aqi-indicator good">AQI: 78</div>
+                    <p>Current: Good</p>
+                    <div class="pollutant-levels">
+                        <span>NO₂: 25 µg/m³</span>
+                        <span>O₃: 38 µg/m³</span>
+                    </div>
+                </div>
+                <div class="city-card" data-city="nashik">
+                    <h3>Nashik</h3>
+                    <div class="aqi-indicator good">AQI: 82</div>
+                    <p>Current: Good</p>
+                    <div class="pollutant-levels">
+                        <span>NO₂: 30 µg/m³</span>
+                        <span>O₃: 42 µg/m³</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="footer-tagline">AirForecast – Advanced air quality forecasting for a healthier future</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

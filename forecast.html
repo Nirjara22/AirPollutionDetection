@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forecast - AirForecast</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Extra table styling (you can also move this into style.css) */
+        .table-container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        #forecastTable {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        #forecastTable th, #forecastTable td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        #forecastTable th {
+            background: #f5f5f5;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">AirForecast 🌿</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cities.html">Cities</a></li>
+                <li><a href="forecast.html" class="active">Forecast</a></li>
+                <li><a href="notifications.html">Notifications</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Forecast Section -->
+   <main class="page-content">
+    <div class="container">
+        <h1>Air Quality Forecast</h1>
+        <p class="page-subtitle">Real-time air quality predictions for Maharashtra cities</p>
+
+        <!-- Controls -->
+        <div class="forecast-controls">
+            <div class="control-group">
+                <label for="timeframe">Forecast Period:</label>
+                <select id="timeframe">
+                    <option value="24">24 Hours</option>
+                    <option value="48">48 Hours</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="pollutant">Pollutant Type:</label>
+                <select id="pollutant">
+                    <option value="NO2">NO₂</option>
+                    <option value="O3">O₃</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="citySelect">Select City:</label>
+                <select id="citySelect">
+                    <option value="delhi">Delhi</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="pune">Pune</option>
+                    <option value="nagpur">Nagpur</option>
+                    <option value="nashik">Nashik</option>
+                    <option value="aurangabad">Aurangabad</option>
+                    <option value="solapur">Solapur</option>
+                    <option value="kolhapur">Kolhapur</option>
+                </select>
+            </div>
+        </div>
+    
+    <!-- City Info Placeholder -->
+    <div id="cityInfo" style="margin-top: 15px;"></div>
+</div>    
+
+        <!-- Forecast Table -->
+        <div class="table-container">
+            <table id="forecastTable">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>City</th>
+                        <th id="pollutantHeader">NO₂ (µg/m³)</th>
+                        <th>AQI</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="forecastTableBody"></tbody>
+            </table>
+        </div>
+
+        <!-- Chart Placeholder -->
+        <div class="chart-section">
+            <h3>Interactive Charts</h3>
+            <canvas id="myChart"></canvas>
+        </div>
+    </div>
+</main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="footer-tagline">AirForecast – Advanced air quality forecasting for a healthier future</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
